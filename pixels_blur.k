@@ -1,7 +1,7 @@
 namespace pixels_blur;
 
 import std;
-import .internal.core;
+import .internal.pixels_blur_core;
 
 struct BlurResult {
     ok:          bool = false,
@@ -30,7 +30,7 @@ fn blur_radius(row: const i64[:], radius: i64) -> BlurResult {
         ok:          true,
         rc:          0,
         window_size: 2 * radius + 1,
-        center_val:  core::blur_at(row, mid, radius),
-        edge_val:    core::blur_at(row, 0, radius),
+        center_val:  pixels_blur_core::blur_at(row, mid, radius),
+        edge_val:    pixels_blur_core::blur_at(row, 0, radius),
     };
 }

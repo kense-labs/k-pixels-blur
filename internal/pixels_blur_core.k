@@ -1,4 +1,4 @@
-namespace core;
+namespace pixels_blur_core;
 
 import std;
 
