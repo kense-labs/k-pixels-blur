@@ -1,6 +1,6 @@
 # k-pixels-blur
 
-K1427 · 多尺度模糊 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
+K1427 · 多尺度模糊 · **v0.1.1** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
 
 纯 K 多尺度盒式模糊算子，对一维信号行执行边界夹紧滑动均值滤波，保持直流常数不变并校验半径边界。
 
@@ -11,7 +11,7 @@ K1427 · 多尺度模糊 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生�
 在消费项目运行以下命令安装并锁定兼容版本，随后在源码中 `import pixels_blur;`：
 
 ```sh
-k add kense-labs/k-pixels-blur --version "^0.1.0"
+k add kense-labs/k-pixels-blur --version "^0.1.1"
 k lock
 k audit
 ```
