@@ -11,14 +11,14 @@ struct BlurResult {
     edge_val:    i64  = 0,
 }
 
-fn blur_diagnostic(rc: i64) -> const u8[:] {
+inline fn blur_diagnostic(rc: i64) -> const u8[:] {
     if rc == 0 { return "ok"; }
     if rc == 1 { return "empty_signal_row"; }
     if rc == 2 { return "invalid_blur_radius"; }
     return "unknown_error";
 }
 
-fn blur_radius(row: const i64[:], radius: i64) -> BlurResult {
+inline fn blur_radius(row: const i64[:], radius: i64) -> BlurResult {
     if row.len == 0 || row.len > 1024 {
         return BlurResult { ok: false, rc: 1, .. };
     }
